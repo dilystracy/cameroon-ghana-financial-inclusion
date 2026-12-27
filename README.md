@@ -37,7 +37,7 @@ Ghana was therefore selected to allow a more recent and comparable analysis.
 - MySQL — database creation, data querying, aggregation, and analytical SQL
 - Python — planned extension
 - Power BI — planned extension
-- 
+  
 ## Dashboard Preview
 
 ![Financial Inclusion Dashboard](financial_inclusion_dashboard.png)
